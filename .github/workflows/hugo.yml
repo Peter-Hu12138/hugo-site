@@ -22,7 +22,8 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v2
         with:
-          hugo-version: "latest"
+          # The newest version that the theme (Congo 2.13) is known to build with; 0.173 fails.
+          hugo-version: "0.154.5"
           extended: true
 
       - name: Build
