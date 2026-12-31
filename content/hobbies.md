@@ -14,7 +14,7 @@ I play with the engineers. I'm grateful that they took me in that summer and sti
 
 ## Dragon boat
 
-I joined the NDUC dragon boat team in fall 2026 to keep up my gym work. I go to at least three gym sessions a week, roughly 8 hours in total. Commitment.
+I joined the New Dragons dragon boat team at U of T in fall 2026 to keep up my gym work. I go to the gym sessions at least three times a week, a commitment of 8 hours per week.
 
 ## Video games
 
