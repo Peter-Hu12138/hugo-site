@@ -1,6 +1,6 @@
 ---
 title: "Vodka: an AI travel planner"
-date: 2025-11-02
+date: 2025-10-26
 ---
 Built in one weekend at NewHacks 2025, where it won Best Domain Name.
 
